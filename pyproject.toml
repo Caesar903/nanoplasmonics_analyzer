@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nanoplasmonics-analyzer"
+version = "7.2.0"
+description = "Desktop analysis of dark-field micro-spectroscopy data of plasmonic nanostructures"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.6,<7",
+    "numpy>=2.0",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "Pillow>=10.0",
+]
+
+[project.gui-scripts]
+nanoplasmonik-analyzer = "nanoplasmonics.gui.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
